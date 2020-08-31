@@ -28,8 +28,8 @@ This format is useful if you have bi-directional conversations (example: client 
 The columns of the file need to be:
 
 1. Conversation ID (string): A unique identifier of the conversation. If the conversation contains multiple utterances, the utterances should share the same identifier.
-1. Utterance timestamp (number): The date at which the utterance was done by the client or agent. This date should be a Unix epoch timestamp with milliseconds precision. In Excel, you can use the following formula to convert a date to the proper format: =(A1-DATE(1970,1,1))*86400000
-Example: 08/27/2020 at 5:28pm should have value 1598549339000.
+1. Utterance timestamp (number): The date at which the utterance was done by the client or agent. This date should be a Unix epoch timestamp with milliseconds precision. In Excel, you can use the following formula to convert a date to the proper format: `=(A1-DATE(1970,1,1))*86400000`
+Example: `08/27/2020 at 5:28pm` should have value `1598549339000`.
 1. Utterance source (string): The source is the person who did the utterance in a conversation. Possible values are client and expert.
 1. Utterance (string): The text of the utterance.
 
@@ -51,5 +51,5 @@ convId2,1565803942004,expert,"You can visit http://www.somesite.com to consult o
 #### Notes
 The CSV file should not have headers (i.e. no columns names on first row).
 The file needs to be encoded using UTF8 in order to properly support non-ascii characters (ex: accents, emojis).
-If saving from Excel, save the file with the “CSV UTF-8 (Comma delimited) (.csv)” format.
+If saving from Excel, save the file with the `CSV UTF-8 (Comma delimited) (.csv)` format.
 
