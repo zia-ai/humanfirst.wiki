@@ -2,7 +2,7 @@ HumanFirst can either work with chat transcripts, or with lists of utterances.
 
 If you have chat transcripts from either human or bot conversations, HumanFirst can import them so that you can see the context around each input. See [Conversations CSV file](#conversations-csv-file-csv) for details on the file format.
 
-If, instead, you have a list of unclassified utterances that you would like to upload, the [Simple utterances](#simple-utterances-file-txt) file is the easiest format. 
+If, instead, you have a list of unclassified utterances that you would like to upload, the [Simple utterances file](#simple-utterances-file-txt) is the easiest format. 
 
 ## Simple utterances file (.txt)
 
