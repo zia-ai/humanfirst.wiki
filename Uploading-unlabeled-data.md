@@ -49,7 +49,7 @@ convId2,1565803942004,expert,"You can visit http://www.somesite.com to consult o
 ```
 
 #### Notes
-The CSV file should not have headers (i.e. no columns names on first row).
-The file needs to be encoded using UTF8 in order to properly support non-ascii characters (ex: accents, emojis).
-If saving from Excel, save the file with the `CSV UTF-8 (Comma delimited) (.csv)` format.
+* The CSV file should not have headers (i.e. no columns names on first row).
+* The file needs to be encoded using UTF8 in order to properly support non-ascii characters (ex: accents, emojis).
+* If saving from Excel, save the file with the `CSV UTF-8 (Comma delimited) (.csv)` format.
 
