@@ -1,0 +1,75 @@
+HumanFirst Studio supports importing and exporting intent data in order to aid in the maintenance of ongoing projects. An intent is a collection of training phrases that represent a specific label in your data. If, instead, you have unlabeled data, take a look at [uploading unlabeled data](https://github.com/zia-ai/humanfirst/wiki/Uploading-unlabeled-data)
+
+Start by creating workspace, then select the `Import intents` button to get started. Select the appropriate file format and the file to be imported. Intents will be visible immediately.
+
+## Supported Formats
+### Rasa
+The following elements will be imported (and kept during export) from a rasa-formatted markdown file.
+
+Intents:
+- name
+- training data
+- tagged entities
+- synonyms
+
+Example:
+```md
+## intent:question
+- How can I crunch things in your [pipeline](product)?
+- I have a question about [HumanFirst studio]{"entity":"product","value":"studio"}
+- I have a question about [studio](product)
+
+## intent:problem
+- I have a problem
+- This feature is not working, can you help out?
+
+## synonym:studio
+- studio
+- humanfirst
+- humanfirst studio
+
+```
+
+Note: Managing entities is not yet supported, but they will be preserved if training phrases are moved between intents.
+
+### Botpress
+HumanFirst Studio expects all intents to be a single file, the top-level object should be a JSON array with each element representing a different intent.
+
+Example:
+```json
+[
+  {
+    "name": "question",
+    "utterances": {
+      "en": [
+        "I have a question about HumanFirst Studio",
+        "I have a question about your product"
+      ]
+    },
+    "slots": [],
+    "contexts": []
+  },
+  {
+    "name": "problem",
+    "utterances": {
+      "en": [
+        "I have a problem",
+        "This feature is not working, can you help out?"
+      ]
+    },
+    "slots": [],
+    "contexts": []
+  }
+]
+```
+
+### CSV
+The CSV format expects the text as the first column, and the intent name as the 2nd column. Fields should be enclosed by quotation marks (") if they contain comas.
+
+```csv
+"I have a question about your product",question
+"I have a question about HumanFirst Studio",question
+"I have a problem",problem
+"This feature is not working, can you help out?",problem
+```
+
