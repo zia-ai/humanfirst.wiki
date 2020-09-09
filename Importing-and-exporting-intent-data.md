@@ -1,6 +1,10 @@
 HumanFirst Studio supports importing and exporting intent data in order to aid in the maintenance of ongoing projects. An intent is a collection of training phrases that represent a specific label in your data. If, instead, you have unlabeled data, take a look at [uploading unlabeled data](https://github.com/zia-ai/humanfirst/wiki/Uploading-unlabeled-data)
 
+## Importing
 Start by creating workspace, then select the `Import intents` button to get started. Select the appropriate file format and the file to be imported. Intents will be visible immediately.
+
+## Exporting
+Select the `Export` section on the left sidebar. Feel free to review which intents have to be exported (you may not want to export some intents that are used to facilitate the discovery process). Select the file format and click `Export` - the file will be downloaded shortly.
 
 ## Supported Formats
 ### Rasa
