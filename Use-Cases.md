@@ -2,11 +2,11 @@ INDEX
 
 * [I have **unlabeled data** and want to **label it efficiently at scale**](#i-have-unlabeled-data-and-want-to-label-it-efficiently-at-scale) 
 * [I want to **map out** a catalog of intent classifiers for a **new project**](#i-want-to-map-out-a-catalog-of-intent-classifiers-for-a-new-project)
-* [I have **labelled data** and need to **find and fix classification errors**]
-* [I want to **find utterances within my data to train an intent**] 
-* [I have **data**, and want to **discover & train new intents**]
-* [I want to **centralize and re-use my NLU data across projects**]
-* [I have data and want to **explore it with NLP-powered fuzzy search**]
+* [I have **labelled data** and need to **find and fix classification errors**](#i-have-labelled-data-and-need-to-find-and-fix-classification-errors)
+* [I want to **find utterances within my data to train an intent**](#i-want-to-find-utterances-within-my-data-to-train-an-intent) 
+* [I have **data**, and want to **discover & train new intents**](#i-have-data-and-want-to-discover--train-new-intents)
+* [I want to **centralize and re-use my NLU data across projects**](#i-want-to-centralize-and-re-use-my-nlu-data-across-projects)
+* [I have data and want to **explore it with NLP-powered fuzzy search**](#i-have-data-and-want-to-explore-it-with-nlp-powered-fuzzy-search)
 
 ***
 
