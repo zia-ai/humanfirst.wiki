@@ -37,7 +37,7 @@ Not sure if you have sufficient data to train an intent? Use HumanFirst to quick
 
 ***
 
-I have **data**, and want to **discover & train new intents **
+I have **data**, and want to **discover & train new intents**
 
 Our streamlined Explorer UX allows you to process incoming data to quickly discover and create new intents, as well as improve existing intents’ training accuracy. 
 
@@ -49,7 +49,7 @@ Import your single-utterance or multi-turn conversational data (upload, or real-
 
 ***
 
-I want to **centralize and re-use my NLU data across projects.**
+I want to **centralize and re-use my NLU data across projects**.
 
 Forget Github, JSON files or separate NLU platforms and formats - centralize all of your projects’ NLU data into the single most powerful NLU data content management solution. 
 
