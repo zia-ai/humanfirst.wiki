@@ -1,4 +1,4 @@
-INDEX
+Use-cases
 
 * [I have **unlabeled data** and want to **label it efficiently at scale**](#i-have-unlabeled-data-and-want-to-label-it-efficiently-at-scale) 
 * [I want to **map out** a catalog of intent classifiers for a **new project**](#i-want-to-map-out-a-catalog-of-intent-classifiers-for-a-new-project)
