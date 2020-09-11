@@ -4,14 +4,6 @@ Our active-learning powered workflows are built for labelling single-utterance a
 
 Discover and create new classes on-the-fly during the labelling process, and quickly crawl your data using our built-in NLU to label more similar data - easily scale to dozens or even hundreds of classes by organizing them in a powerful and completely flexible hierarchical structure.  
 
-Workflow:
-* Import data 
-* Create labels 
-* Explore + select utterance(s) 
-* ML-assisted ranking 
-* Export labelled data 
-
-
 ***
 
 I want to **map out** a catalog of intent classifiers for a **new project**
@@ -22,9 +14,6 @@ Invite your colleagues to brainstorm, collaborate, and iterate on your intents a
 Our bottom-up workflow (starting from utterances) allows you to easily crowd-source an initial set of utterances (from your team, or even Amazon Turk)!  to bootstrap your initial list of intents.  
 
 Merge, split and re-organize intents using a simple drag & drop interface to quickly iterate on the final structure. 
-
-Workflow:
-* Source 
 
 ***
 
