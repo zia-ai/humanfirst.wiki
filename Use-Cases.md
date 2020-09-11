@@ -1,4 +1,16 @@
-I have **unlabeled data** and want to **label it efficiently at scale** 
+INDEX
+
+* [I have **unlabeled data** and want to **label it efficiently at scale**](#i-have-unlabeled-data-and-want-to-label-it-efficiently-at-scale) 
+* [I want to **map out** a catalog of intent classifiers for a **new project**](#i-want-to-map-out-a-catalog-of-intent-classifiers-for-a-new-project)
+* [I have **labelled data** and need to **find and fix classification errors**]
+* [I want to **find utterances within my data to train an intent**] 
+* [I have **data**, and want to **discover & train new intents**]
+* [I want to **centralize and re-use my NLU data across projects**]
+* [I have data and want to **explore it with NLP-powered fuzzy search**]
+
+***
+
+### I have **unlabeled data** and want to **label it efficiently at scale** 
 
 Our active-learning powered workflows are built for labelling single-utterance and multi-turn conversational data at scale. 
 
@@ -6,7 +18,7 @@ Discover and create new classes on-the-fly during the labelling process, and qui
 
 ***
 
-I want to **map out** a catalog of intent classifiers for a **new project**
+### I want to **map out** a catalog of intent classifiers for a **new project**
 
 Forget Excel and complex workflows - quickly map out, organize and manage the intents you need to support for your project, with the most simple and powerful intent content management system. 
 
@@ -17,7 +29,7 @@ Merge, split and re-organize intents using a simple drag & drop interface to qui
 
 ***
 
-I have **labelled data** and need to **find and fix classification errors** 
+### I have **labelled data** and need to **find and fix classification errors** 
 
 Import existing NLU project data via a simple CSV format, and streamline your review/QA process. 
 
@@ -27,7 +39,7 @@ Fix problematic labels and re-assign training phrases to different intents, with
 
 ***
 
-I want to **find utterances within my data to train an intent**. 
+### I want to **find utterances within my data to train an intent**. 
 
 The quality of your NLU depends on high-quality examples of utterances to train intents, and manually creating these utterances requires a lot of time and creativity - why not use existing datasets to dramatically accelerate this process? 
 
@@ -37,7 +49,7 @@ Not sure if you have sufficient data to train an intent? Use HumanFirst to quick
 
 ***
 
-I have **data**, and want to **discover & train new intents**
+### I have **data**, and want to **discover & train new intents**
 
 Our streamlined Explorer UX allows you to process incoming data to quickly discover and create new intents, as well as improve existing intents’ training accuracy. 
 
@@ -49,7 +61,7 @@ Import your single-utterance or multi-turn conversational data (upload, or real-
 
 ***
 
-I want to **centralize and re-use my NLU data across projects**.
+### I want to **centralize and re-use my NLU data across projects**.
 
 Forget Github, JSON files or separate NLU platforms and formats - centralize all of your projects’ NLU data into the single most powerful NLU data content management solution. 
 
@@ -61,7 +73,7 @@ Easily export any subset of your NLU data at any time, to any NLU or chatbot pla
 
 ***
 
-I have data and want to **explore it with NLP-powered fuzzy search**
+### I have data and want to **explore it with NLP-powered fuzzy search**
 
 Most meaning in conversational data is implicit and doesn’t contain specific keywords. In addition, keywords can contain typos, or can mean something completely different depending on context. 
 
