@@ -5,6 +5,7 @@
 - How to create a workspace
 
 
+
 ### Uploading raw data
 
 [Tutorial video](https://vimeo.com/455826494 "Uploading raw data")
@@ -14,11 +15,13 @@
 - See [Uploading unlabeled data](https://github.com/zia-ai/humanfirst/wiki/Uploading-unlabeled-data) for more details
 
 
+
 ### Exploring raw data
 
 [Tutorial video](https://vimeo.com/455826154 "Exploring raw data")
 - Explore uploaded data
 - Use similarity matching to get a to quickly find utterances from which to build a classifier
+
 
 
 ### Creating intents from raw data
@@ -30,9 +33,12 @@
     - this is the recommended approach once you have many well trained intents.
 
 
+
 ### Creating intents when you don't have data
 
 [Tutorial video](https://vimeo.com/455826345 "Creating intents without data")
+
+
 
 ### Using intent hierarchy
 
@@ -40,10 +46,14 @@
 - Use intent hierarchies to expand & refine your intent classifiers
 - Intent hierarchies help you collect utterances for an abstract concept (_ex: has a problem_), and lets you refine the broad intent into more specialized sub-intents.
 
+
+
 ### Merging similar intents
 
 [Tutorial video](https://vimeo.com/455826470 "Merging similar intents")
 - Merge similar or duplicate intents to create a single, stronger intent classifier.
+
+
 
 ### Exporting your HumanFirst project
 
