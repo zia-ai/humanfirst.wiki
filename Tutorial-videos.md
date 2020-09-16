@@ -1,24 +1,28 @@
 ### HumanFirst workspaces
 
 [Watch video](https://vimeo.com/455826554 "HumanFirst workspaces")
-- What are workspaces
-- How to create a workspace
+- What are workspaces: A workspace is where you are able to discover, create, train and organize intents. You will also have access to your imported conversational data, allowing you to explore and find similar utterances easily and efficiently. Of course, you’re able to invite your team members to your created workspaces to collaborate on projects.
+- How to create a workspace: In the right panel, simply type your new workspace’s name and click “Create”. You can enter this new workspace by clicking on it’s name in the center column.
 
 
 ### Uploading raw data
 
 [Watch video](https://vimeo.com/455826494 "Uploading raw data")
-- How to upload unlabeled data to a workspace
-    - How to upload a simple utterance list
-    - How to upload a conversation list or chat transcript
-- See [Uploading unlabeled data](https://github.com/zia-ai/humanfirst/wiki/Uploading-unlabeled-data) for more details
+- How to upload unlabeled data to a workspace: Once you’ve entered a workspace, click on “Manage Data” in the left column. You will then be prompted to choose between importing an utterance or conversation list. An utterance list can be uploaded using a TXT file with one utterance (word or phrase) per line. A conversation list can be uploaded using a CSV file. The needed columns are: 
+1) conversation_id (string), 
+2) timestamp (integer representing the number of miliseconds since Jan 1 1970, UTC. (unix epoch)), 
+3) source ("client" or "expert") and 
+4) utterance (string). 
+- To upload either data set, simply drag and drop or click “Browse Files” to select a file from your computer.
+See Uploading unlabeled data for more details
 
 
 ### Exploring raw data
 
 [Watch video](https://vimeo.com/455826154 "Exploring raw data")
-- Explore uploaded data
-- Use similarity matching to get a to quickly find utterances from which to build a classifier
+- Explore uploaded data: To explore the data that you have imported, you can hover over the uploaded file and click “Explore” or you can click “Explore/Label data” in the left menu column. 
+- Here you will see a list of your uploaded utterances. If you are already aware of intents that exist in your data set and are looking for specific utterances, you can use the search function directly above the utterance list. If you are looking to discover intents from your data set, you may select individual utterances by clicking the boxes on the left of the column. In either case, the list of utterances will be automatically re-sorted based on the similarity of the selected utterance. You can toggle this feature by clicking the check box in the right pane, next to “Automatically sort by similarity”. Leaving this unchecked will maintain a static list that will remain in the same order no matter how many utterances you select.
+
 
 
 ### Creating intents from raw data
