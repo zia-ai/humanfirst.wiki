@@ -54,4 +54,4 @@ See Uploading unlabeled data for more details
 ### Exporting your HumanFirst project
 
 [Watch video](https://vimeo.com/455826220 "Exporting your HumanFirst project")
-- Once you've built, improved & refactored your intent classifiers in HumanFirst, you can export them for use in your 3rd party NLU platform of choice, such as RASA, Botpress, or a custom CSV format.
+- Once you've built, improved & refactored your intent classifiers in HumanFirst, you can export them for use in your 3rd party NLU platform of choice, such as RASA, Botpress, or a custom CSV format. This can be done from the "Export Workspace" menu. You will be promted to select which intents you wish to export as well as the file format.
