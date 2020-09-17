@@ -8,5 +8,5 @@ Join hundreds of NLU/NLP developers, product owners and QA beta users who use Hu
 
 Not sure how/when HumanFirst fits within your workflow? Check out a few [ use-cases ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases). 
 
-We also have some [tutorial videos](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos) available
+We also have some [tutorial videos](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos).
 
