@@ -52,7 +52,9 @@ See Uploading unlabeled data for more details
 ### Merging similar intents
 
 [Watch video](https://vimeo.com/455826470 "Merging similar intents")
-- Merge similar or duplicate intents to create a single, stronger intent classifier.
+- Whenever creating many intents, it is always possible to create two very similar intents. In this case, you’d like to merge these intents together, grouping all their training data together. 
+- Doing this is very simple. From the “Manage Intents” menu, you can drag one of the intents onto the other. You will then be prompted to decide between making this intent a child of the other (a sub-intent) or merging the intents all together. Simply click the “Merge intents” toggle and “confirm” to finish merging these intents.
+
 
 
 ### Exporting your HumanFirst project
