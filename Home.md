@@ -1,6 +1,6 @@
 Welcome to the HumanFirst wiki! _Select any article from the sidebar to get started_.
 
-**HumanFirst** is the most powerful platform to 
+HumanFirst is the most powerful platform to 
 * **improve the performance of existing NLU models**, and 
 * **accelerate the design & development of new NLU models** 
 
