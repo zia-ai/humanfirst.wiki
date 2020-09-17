@@ -5,9 +5,9 @@
 - How to create a workspace: In the right panel, simply type your new workspace’s name and click “Create”. You can enter this new workspace by clicking on it’s name in the center column.
 
 
-### Uploading raw data
+### Uploading unlabeled data
 
-[Watch video](https://vimeo.com/455826494 "Uploading raw data")
+[Watch video](https://vimeo.com/455826494 "Uploading unlabeled data")
 - How to upload unlabeled data to a workspace: Once you’ve entered a workspace, click on “Manage Data” in the left column. You will then be prompted to choose between importing an utterance or conversation list. An utterance list can be uploaded using a TXT file with one utterance (word or phrase) per line. A conversation list can be uploaded using a CSV file. The needed columns are: 
 1) conversation_id (string), 
 2) timestamp (integer representing the number of miliseconds since Jan 1 1970, UTC. (unix epoch)), 
@@ -17,17 +17,17 @@
 See Uploading unlabeled data for more details
 
 
-### Exploring raw data
+### Exploring unlabeled data
 
-[Watch video](https://vimeo.com/455826154 "Exploring raw data")
+[Watch video](https://vimeo.com/455826154 "Exploring unlabeled data")
 - Explore uploaded data: To explore the data that you have imported, you can hover over the uploaded file and click “Explore” or you can click “Explore/Label data” in the left menu column. 
 - Here you will see a list of your uploaded utterances. If you are already aware of intents that exist in your data set and are looking for specific utterances, you can use the search function directly above the utterance list. If you are looking to discover intents from your data set, you may select individual utterances by clicking the boxes on the left of the column. In either case, the list of utterances will be automatically re-sorted based on the similarity of the selected utterance. You can toggle this feature by clicking the check box in the right pane, next to “Automatically sort by similarity”. Leaving this unchecked will maintain a static list that will remain in the same order no matter how many utterances you select.
 
 
 
-### Creating intents from raw data
+### Creating intents from unlabeled data
 
-[Watch video](https://vimeo.com/455826408 "Creating intent from raw data")
+[Watch video](https://vimeo.com/455826408 "Creating intent from unlabeled data")
 - If you have very few or no intents created yet, it is recommended to use the “Explore/Label data” function. Here you’ll be able to select utterances and be quickly shown similar utterances as the list re-ranks based on similarity. You are able to create an intent from these utterances by clicking “Next” in the right column and then “Create here” in the left column. You will then be prompted to name the intent whatever you wish. 
 - When you have many well trained intents, or you are aware of intents that exist in your data, it is recommended to create intents directly from the “Manage Intents” menu. From here, you can click “Create Intent” directly above all previously created intents. After naming this new intent, you are able to manually add training phrases (in the top right of the page) before being shown similarity-based suggestions based on your utterance data. You are able to accept singular utterances by clicking on the phrase and reject utterances by clicking on the “x” to the right of the given phrase. You are also able to accept and reject all remaining utterances by clicking on the respective buttons beneath the list. After creating the intent you are always able to train it further using this approach simply by clicking on the intent and then on “Get utterance suggestions” in the right column.
 
