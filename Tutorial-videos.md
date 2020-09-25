@@ -64,6 +64,7 @@ See Uploading unlabeled data for more details
 [Watch video](https://vimeo.com/455826470 "Merging similar intents")
 - Whenever creating many intents, it is always possible to create two very similar intents. In this case, you’d like to merge these intents, grouping together all their training data. 
 - Doing this is very simple. From the “Labeled data” menu, you can drag one of the intents onto the other. You will then be prompted to decide between making this intent a child of the other (a sub-intent) or merging the intents together. Simply click the “Merge intents” toggle and “confirm” to finish merging these intents.
+![](https://github.com/zia-ai/humanfirst/blob/master/media/wiki/Merge%20Intents.gif)
 
 
 
