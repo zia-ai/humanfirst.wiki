@@ -3,6 +3,8 @@
 
 [Uploading Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#uploading-unlabeled-data)
 
+[Exploring Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#exploring-unlabeled-data)
+
 
 ### HumanFirst workspaces
 
