@@ -54,13 +54,16 @@
 
 [Watch video](https://vimeo.com/455826408 "Creating intent from unlabeled data")
 - If you have very few or no intents created yet, it is recommended to work from the “Unlabeled data” menu. Here you’ll be able to select utterances and be quickly shown similar utterances as the list re-ranks based on similarity. You are able to create an intent from these utterances by clicking “Next” in the right column and then “Create here” in the left column. You will then be prompted to name the intent whatever you wish. 
+![](https://github.com/zia-ai/humanfirst/blob/master/media/wiki/Create%20Intent.gif)
 - When you have many well trained intents, or you are aware of intents that exist in your data, it is recommended to create intents directly from the “Labeled data” menu. From here, you can click “Create Intent” directly above all previously created intents. After naming this new intent, you are able to manually add training phrases (in the top right of the page) before being shown similarity-based suggestions based on your utterance data. You are able to accept singular utterances by clicking on the phrase and reject utterances by clicking on the “x” to the right of the given phrase. You are also able to accept and reject all remaining utterances by clicking on the respective buttons beneath the list. After creating the intent you are always able to train it further using this approach simply by clicking on the intent and then on “Get utterance suggestions” in the right column.
+![](https://github.com/zia-ai/humanfirst/blob/master/media/wiki/Create%20Known%20Intent.gif)
 
 
 
 ### Training intents with similarity search
 
 - The best way to efficiently train your intents is by using our similarity search feature. It can be accessed be clicking on the intent you would like to train when in the "Labeled data" menu. Simply click on "Get utterance suggestions" in the right panel and similarity based suggestions will be shown. You can add the utterance to the selected intent simply by clicking on it. When none of the remaining suggestions match the intent, you can reject them by clicking "None of these look good". Our machine learning model is improved by both accepted and rejected intents. You can also refresh the list, after selecting at least one utterance, by clicking on the spinning arrows directly below the list.
+![](https://github.com/zia-ai/humanfirst/blob/master/media/wiki/Tinder%20Train.gif)
 
 
 
@@ -68,7 +71,9 @@
 
 [Watch video](https://vimeo.com/455826345 "Creating intents without data")
 - When you don’t have data, creating valuable intents can be difficult. Most current solutions force you to create intents first and then manually add training phrases. HumanFirst allows you to work the other way around. 
-- The suggested approach would be to create a TXT file with a brainstorm of relevant utterances. Once it has been imported you’ll be able to discover intents how you normally would from the “Unlabeled data” menu (see Uploading and Exploring Unlabeled Data).
+- The suggested approach would be to create a TXT file with a brainstorm of relevant utterances. Once it has been imported you’ll be able to discover intents how you normally would from the “Unlabeled data” menu (see 
+[Uploading](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#uploading-unlabeled-data) and 
+[Exploring Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#exploring-unlabeled-data)).
 
 
 ### Using intent hierarchy
