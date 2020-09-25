@@ -37,7 +37,7 @@ See Uploading unlabeled data for more details
 
 [Watch video](https://vimeo.com/455826345 "Creating intents without data")
 - When you don’t have data, creating valuable intents can be difficult. Most current solutions force you to create intents first and then manually add training phrases. HumanFirst allows you to work the other way around. 
-- The suggested approach would be to create a TXT file with a brainstorm of relevant utterances. Once it has been imported you’ll be able to discover intents how you normally would from the “Explore/Label data” menu (see Uploading and Exploring Raw Data).
+- The suggested approach would be to create a TXT file with a brainstorm of relevant utterances. Once it has been imported you’ll be able to discover intents how you normally would from the “Explore/Label data” menu (see Uploading and Exploring Unlabeled Data).
 
 
 ### Using intent hierarchy
