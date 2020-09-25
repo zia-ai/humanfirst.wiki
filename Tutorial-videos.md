@@ -49,7 +49,7 @@ See Uploading unlabeled data for more details
 ### Using intent hierarchy
 
 [Watch video](https://vimeo.com/455826223 "Using intent Hierarchy")
-- Intent hierarchies help you collect utterances for an abstract concept and create a generic intent (ex: has a problem), and lets you refine it into more specialized sub-intents or specific intents (ex: payment isn't processing).
+- Intent hierarchies help you collect utterances for an abstract concept and create a generic intent (ex: Has a question), and lets you refine it into more specialized sub-intents or specific intents (ex: Do you offer free trials).
 - From the “Labeled data” menu you are able to create sub-intents by clicking on the higher level intent and then clicking “Create sub-intent” directly beneath it.
 - You are also able to create sub-intents by using the utterances already present in the generic intent. To do this, click on an intent and then on “Refactor utterances” in the right panel. You will then be able to select all utterances that may be grouped into a sub-intent while having the list re-sort, similar to the experience in “Unlabeled data”. You can then click “Next” and select the destination for these utterances. They can be used to create a sub-intent by clicking “Create here” beneath the original intent or they can be added to an existing intent by hovering over the intent and clicking “Move here”.
 
