@@ -1,14 +1,14 @@
 ### HumanFirst workspaces
 
 [Watch video](https://vimeo.com/455826554 "HumanFirst workspaces")
-- What are workspaces: A workspace is where you are able to discover, create, train and organize intents. You will also have access to your imported conversational data, allowing you to explore and find similar utterances easily and efficiently. Of course, you’re able to invite your team members to your created workspaces to collaborate on projects.
-- How to create a workspace: In the right panel, simply type your new workspace’s name and click “Create”. You can enter this new workspace by clicking on it’s name in the center column.
+- What are workspaces: A workspace is where you are able to discover, create, train and organize intents. You will also have access to your imported 2-way conversations or utterance lists, allowing you to explore and find similar utterances easily and efficiently. Of course, you’re able to invite your team members to your created workspaces to collaborate on projects using the user menu found in the left panel.
+- How to create a workspace: In the right panel, simply type your new workspace’s name and click “Create”. You can enter this new workspace by clicking on its name in the center column.
 
 
 ### Uploading unlabeled data
 
 [Watch video](https://vimeo.com/455826494 "Uploading unlabeled data")
-- How to upload unlabeled data to a workspace: Once you’ve entered a workspace, click on “Manage Data” in the left column. You will then be prompted to choose between importing an utterance or conversation list. An utterance list can be uploaded using a TXT file with one utterance (word or phrase) per line. A conversation list can be uploaded using a CSV file. The needed columns are: 
+- How to upload unlabeled data to a workspace: Once you’ve entered a workspace, click on “Data Sources” in the left column. You will then be prompted to choose between importing an utterance list or 2-way conversation log. An utterance list can be uploaded using a TXT file with one utterance (word or phrase) per line. A conversation list can be uploaded using a CSV file. The needed columns for the CSV are: 
 1) conversation_id (string), 
 2) timestamp (integer representing the number of miliseconds since Jan 1 1970, UTC. (unix epoch)), 
 3) source ("client" or "expert") and 
@@ -20,8 +20,8 @@ See Uploading unlabeled data for more details
 ### Exploring unlabeled data
 
 [Watch video](https://vimeo.com/455826154 "Exploring unlabeled data")
-- Explore uploaded data: To explore the data that you have imported, you can hover over the uploaded file and click “Explore” or you can click “Explore/Label data” in the left menu column. 
-- Here you will see a list of your uploaded utterances. If you are already aware of intents that exist in your data set and are looking for specific utterances, you can use the search function directly above the utterance list. If you are looking to discover intents from your data set, you may select individual utterances by clicking the boxes on the left of the column. In either case, the list of utterances will be automatically re-sorted based on the similarity of the selected utterance. You can toggle this feature by clicking the check box in the right pane, next to “Automatically sort by similarity”. Leaving this unchecked will maintain a static list that will remain in the same order no matter how many utterances you select.
+- Explore uploaded data: To explore the data that you have imported, you can hover over the uploaded file and click “Explore” or you can click “Unlabeled Data” in the left column. 
+- Here you will see a list of your uploaded utterances. If you are already aware of intents that exist in your data set and are looking for specific utterances, you can use the search function directly above the list of utterances. If you are looking to discover intents from your data set, you may select individual utterances by clicking the boxes on the left of the column. In either case, the list of utterances will be automatically re-sorted based on the similarity of the selected utterance. You can toggle this feature by clicking the check box directly below the last selected utterance, next to “Update on select”. Leaving this unchecked will maintain a static list that will remain in the same order no matter how many utterances you select.
 
 
 
