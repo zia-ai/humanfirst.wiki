@@ -37,14 +37,16 @@
 3) source ("client" or "expert") and 
 4) utterance (string). 
 - To upload either data set, simply drag and drop or click “Browse Files” to select a file from your computer.
-See Uploading unlabeled data for more details
+![](https://github.com/zia-ai/humanfirst/blob/master/media/wiki/Upload%20Data.gif)
 
 
 ### Exploring unlabeled data
 
 [Watch video](https://vimeo.com/455826154 "Exploring unlabeled data")
 - Explore uploaded data: To explore the data that you have imported, you can hover over the uploaded file and click “Explore” or you can click “Unlabeled Data” in the left column. 
+![](https://github.com/zia-ai/humanfirst/blob/master/media/wiki/Unlabeled%20data.png)
 - Here you will see a list of your uploaded utterances. If you are already aware of intents that exist in your data set and are looking for specific utterances, you can use the search function directly above the list of utterances. If you are looking to discover intents from your data set, you may select individual utterances by clicking the boxes on the left of the column. In either case, the list of utterances will be automatically re-sorted based on the similarity of the selected utterance. You can toggle this feature by clicking the check box directly below the last selected utterance, next to “Update on select”. Leaving this unchecked will maintain a static list that will remain in the same order no matter how many utterances you select.
+![](https://github.com/zia-ai/humanfirst/blob/master/media/wiki/Explore%20Unlabeled%20data.gif)
 
 
 
