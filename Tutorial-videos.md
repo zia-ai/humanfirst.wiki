@@ -35,7 +35,7 @@ See Uploading unlabeled data for more details
 
 ### Training intents with similarity search
 
-- 
+- The best way to efficiently train your intents is by using our similarity search feature. It can be accessed be clicking on the intent you would like to train when in the "Labeled data" menu. Simply click on "Get utterance suggestions" in the right panel and similarity based suggestions will be shown. You can add the utterance to the selected intent simply by clicking on it. When none of the remaining suggestions match the intent, you can reject them by clicking "None of these look good". Our machine learning model is improved by both accepted and rejected intents. You can also refresh the list, after selecting at least one utterance, by clicking on the spinning arrows directly below the list.
 
 
 
@@ -43,27 +43,27 @@ See Uploading unlabeled data for more details
 
 [Watch video](https://vimeo.com/455826345 "Creating intents without data")
 - When you don’t have data, creating valuable intents can be difficult. Most current solutions force you to create intents first and then manually add training phrases. HumanFirst allows you to work the other way around. 
-- The suggested approach would be to create a TXT file with a brainstorm of relevant utterances. Once it has been imported you’ll be able to discover intents how you normally would from the “Explore/Label data” menu (see Uploading and Exploring Unlabeled Data).
+- The suggested approach would be to create a TXT file with a brainstorm of relevant utterances. Once it has been imported you’ll be able to discover intents how you normally would from the “Unlabeled data” menu (see Uploading and Exploring Unlabeled Data).
 
 
 ### Using intent hierarchy
 
 [Watch video](https://vimeo.com/455826223 "Using intent Hierarchy")
-- Intent hierarchies help you collect utterances for an abstract concept (ex: has a problem), and lets you refine the broad intent into more specialized sub-intents.
-- From the “Manage Intents” menu you are able to create sub-intents by clicking on the higher level intent and then clicking “Create sub-intent” directly beneath it.
-- You are also able to create sub-intents by using the utterances already present  in the higher level intent. To do this, click on an intent and then on “Refactor utterances” in the right panel. You will then be able to select all utterances that may be grouped into a sub-intent while having the list re-sort, similar to the experience in “Explore/Label data”. You can then click “next” and select the destination for these utterances. They can be used to create a sub-intent by clicking “Create here” beneath the original intent or they can be added to an existing intent by hovering over the intent and clicking “Move here”.
+- Intent hierarchies help you collect utterances for an abstract concept and create a generic intent (ex: has a problem), and lets you refine it into more specialized sub-intents or specific intents (ex: payment isn't processing).
+- From the “Labeled data” menu you are able to create sub-intents by clicking on the higher level intent and then clicking “Create sub-intent” directly beneath it.
+- You are also able to create sub-intents by using the utterances already present in the generic intent. To do this, click on an intent and then on “Refactor utterances” in the right panel. You will then be able to select all utterances that may be grouped into a sub-intent while having the list re-sort, similar to the experience in “Unlabeled data”. You can then click “Next” and select the destination for these utterances. They can be used to create a sub-intent by clicking “Create here” beneath the original intent or they can be added to an existing intent by hovering over the intent and clicking “Move here”.
 
 
 
 ### Merging similar intents
 
 [Watch video](https://vimeo.com/455826470 "Merging similar intents")
-- Whenever creating many intents, it is always possible to create two very similar intents. In this case, you’d like to merge these intents together, grouping all their training data together. 
-- Doing this is very simple. From the “Manage Intents” menu, you can drag one of the intents onto the other. You will then be prompted to decide between making this intent a child of the other (a sub-intent) or merging the intents all together. Simply click the “Merge intents” toggle and “confirm” to finish merging these intents.
+- Whenever creating many intents, it is always possible to create two very similar intents. In this case, you’d like to merge these intents, grouping together all their training data. 
+- Doing this is very simple. From the “Labeled data” menu, you can drag one of the intents onto the other. You will then be prompted to decide between making this intent a child of the other (a sub-intent) or merging the intents together. Simply click the “Merge intents” toggle and “confirm” to finish merging these intents.
 
 
 
 ### Exporting your HumanFirst project
 
 [Watch video](https://vimeo.com/455826220 "Exporting your HumanFirst project")
-- Once you've built, improved & refactored your intent classifiers in HumanFirst, you can export them for use in your 3rd party NLU platform of choice, such as RASA, Botpress, or a custom CSV format. This can be done from the "Export Workspace" menu. You will be promted to select which intents you wish to export as well as the file format.
+- Once you've built, improved & refactored your intent classifiers in HumanFirst, you can export them for use in your 3rd party NLU platform of choice, such as RASA, Botpress, or a custom CSV format. This can be done from the "Export/integrations" menu. You will be prompted to select which intents you wish to export as well as the file format.
