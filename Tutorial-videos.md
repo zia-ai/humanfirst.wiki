@@ -13,6 +13,8 @@
 
 [Using Intent Hierarchy](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#using-intent-hierarchy)
 
+[Merging Similar Intents](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#merging-similar-intents)
+
 
 ### HumanFirst workspaces
 
