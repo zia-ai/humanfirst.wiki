@@ -9,7 +9,7 @@
 
 [Training Intents with Similarity Search](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#training-intents-with-similarity-search)
 
-
+[Creating Intents without Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#creating-intents-when-you-dont-have-data)
 
 
 ### HumanFirst workspaces
