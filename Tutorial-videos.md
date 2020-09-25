@@ -28,8 +28,14 @@ See Uploading unlabeled data for more details
 ### Creating intents from unlabeled data
 
 [Watch video](https://vimeo.com/455826408 "Creating intent from unlabeled data")
-- If you have very few or no intents created yet, it is recommended to use the “Explore/Label data” function. Here you’ll be able to select utterances and be quickly shown similar utterances as the list re-ranks based on similarity. You are able to create an intent from these utterances by clicking “Next” in the right column and then “Create here” in the left column. You will then be prompted to name the intent whatever you wish. 
-- When you have many well trained intents, or you are aware of intents that exist in your data, it is recommended to create intents directly from the “Manage Intents” menu. From here, you can click “Create Intent” directly above all previously created intents. After naming this new intent, you are able to manually add training phrases (in the top right of the page) before being shown similarity-based suggestions based on your utterance data. You are able to accept singular utterances by clicking on the phrase and reject utterances by clicking on the “x” to the right of the given phrase. You are also able to accept and reject all remaining utterances by clicking on the respective buttons beneath the list. After creating the intent you are always able to train it further using this approach simply by clicking on the intent and then on “Get utterance suggestions” in the right column.
+- If you have very few or no intents created yet, it is recommended to work from the “Unlabeled data” menu. Here you’ll be able to select utterances and be quickly shown similar utterances as the list re-ranks based on similarity. You are able to create an intent from these utterances by clicking “Next” in the right column and then “Create here” in the left column. You will then be prompted to name the intent whatever you wish. 
+- When you have many well trained intents, or you are aware of intents that exist in your data, it is recommended to create intents directly from the “Labeled data” menu. From here, you can click “Create Intent” directly above all previously created intents. After naming this new intent, you are able to manually add training phrases (in the top right of the page) before being shown similarity-based suggestions based on your utterance data. You are able to accept singular utterances by clicking on the phrase and reject utterances by clicking on the “x” to the right of the given phrase. You are also able to accept and reject all remaining utterances by clicking on the respective buttons beneath the list. After creating the intent you are always able to train it further using this approach simply by clicking on the intent and then on “Get utterance suggestions” in the right column.
+
+
+
+### Training intents with similarity search
+
+- 
 
 
 
