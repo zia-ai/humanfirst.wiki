@@ -11,6 +11,8 @@
 
 [Creating Intents without Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#creating-intents-when-you-dont-have-data)
 
+[Using Intent Hierarchy](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#using-intent-hierarchy)
+
 
 ### HumanFirst workspaces
 
