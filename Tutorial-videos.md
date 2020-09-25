@@ -15,6 +15,8 @@
 
 [Merging Similar Intents](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#merging-similar-intents)
 
+[Exporting your Project](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#exporting-your-humanfirst-project)
+
 
 ### HumanFirst workspaces
 
