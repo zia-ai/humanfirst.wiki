@@ -1,19 +1,27 @@
-# Tutorial Videos
+# Menu
 
-[Workspaces](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#humanfirst-workspaces)
+## [ Home ](https://github.com/zia-ai/humanfirst/wiki)
 
-[Uploading Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#uploading-unlabeled-data)
+## [ What can I do with HumanFirst? ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases)
 
-[Exploring Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#exploring-unlabeled-data)
+## Tutorial videos 
 
-[Creating Intents from Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#creating-intents-from-unlabeled-data)
+> ### [Workspaces](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#humanfirst-workspaces)
 
-[Training Intents with Similarity Search](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#training-intents-with-similarity-search)
+> ### [Uploading Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Uploading-unlabeled-data)
 
-[Creating Intents without Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#creating-intents-when-you-dont-have-data)
+> ### [Importing labeled data / existing project](https://github.com/zia-ai/humanfirst/wiki/Importing-and-exporting-intent-data)
 
-[Using Intent Hierarchy](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#using-intent-hierarchy)
+> ### [Exploring Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#exploring-unlabeled-data)
 
-[Merging Similar Intents](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#merging-similar-intents)
+> ### [Creating Intents from Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#creating-intents-from-unlabeled-data)
 
-[Exporting your Project](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#exporting-your-humanfirst-project)
+> ### [Training Intents with Similarity Search](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#training-intents-with-similarity-search)
+
+> ### [Creating Intents without Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#creating-intents-when-you-dont-have-data)
+
+> ### [Using Intent Hierarchy](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#using-intent-hierarchy)
+
+> ### [Merging Similar Intents](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#merging-similar-intents)
+
+> ### [Exporting your Project](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#exporting-your-humanfirst-project)
