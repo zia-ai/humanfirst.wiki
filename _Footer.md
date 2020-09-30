@@ -1,1 +1,1 @@
-### [Create a free HumanFirst Beta Account!](https://www.humanfirst.ai/request-an-account)
+### [Create a free HumanFirst Beta Account!](https://studio.humanfirst.ai/sign-up/create-account)
