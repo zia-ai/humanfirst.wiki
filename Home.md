@@ -1,8 +1,8 @@
-Welcome to the HumanFirst wiki! _Select any article from the sidebar to get started_.
+<img src="https://www.creativedestructionlab.com/wp-content/uploads/2019/06/HumanFirrst.png" width="100"></img> 
 
-HumanFirst is the most powerful platform to 
-* **improve the performance of existing NLU models**, and 
-* **accelerate the design & development of new NLU models** 
+# Welcome to the HumanFirst documentation!
+
+HumanFirst allows you to improve the performance of existing NLU models, and accelerate the design & development of new NLU models. 
 
 Join hundreds of NLU/NLP developers, product owners and QA beta users who use HumanFirst to more efficiently manage their NLU data throughout the development lifecycle.
 
