@@ -6,22 +6,22 @@
 
 ## Tutorial videos 
 
-> ### [Workspaces](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#humanfirst-workspaces)
+> #### [Workspaces](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#humanfirst-workspaces)
 
-> ### [Uploading Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Uploading-unlabeled-data)
+> #### [Uploading Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Uploading-unlabeled-data)
 
-> ### [Importing labeled data / existing project](https://github.com/zia-ai/humanfirst/wiki/Importing-and-exporting-intent-data)
+> #### [Importing labeled data / existing project](https://github.com/zia-ai/humanfirst/wiki/Importing-and-exporting-intent-data)
 
-> ### [Exploring Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#exploring-unlabeled-data)
+> #### [Exploring Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#exploring-unlabeled-data)
 
-> ### [Creating Intents from Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#creating-intents-from-unlabeled-data)
+> #### [Creating Intents from Unlabeled Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#creating-intents-from-unlabeled-data)
 
-> ### [Training Intents with Similarity Search](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#training-intents-with-similarity-search)
+> #### [Training Intents with Similarity Search](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#training-intents-with-similarity-search)
 
-> ### [Creating Intents without Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#creating-intents-when-you-dont-have-data)
+> #### [Creating Intents without Data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#creating-intents-when-you-dont-have-data)
 
-> ### [Using Intent Hierarchy](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#using-intent-hierarchy)
+> #### [Using Intent Hierarchy](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#using-intent-hierarchy)
 
-> ### [Merging Similar Intents](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#merging-similar-intents)
+> #### [Merging Similar Intents](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#merging-similar-intents)
 
-> ### [Exporting your Project](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#exporting-your-humanfirst-project)
+> #### [Exporting your Project](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#exporting-your-humanfirst-project)
