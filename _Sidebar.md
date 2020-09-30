@@ -1,10 +1,10 @@
-# Menu
+## Menu
 
-## [ Home ](https://github.com/zia-ai/humanfirst/wiki)
+### [ Home ](https://github.com/zia-ai/humanfirst/wiki)
 
-## [ What can I do with HumanFirst? ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases)
+### [ What can I do with HumanFirst? ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases)
 
-## Tutorial videos 
+### Tutorial videos 
 
 > #### [Workspaces](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#humanfirst-workspaces)
 
