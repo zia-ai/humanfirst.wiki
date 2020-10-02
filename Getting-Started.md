@@ -1,0 +1,8 @@
+HumanFirst is platform agnostic and serves as the data hub for your NLU projects. It can help improve the accuracy of existing models as well as accelerate the development of new NLU models. 
+
+Jump to: []()
+
+### Improving Accuracy of Existing NLU Models and Project
+
+With HumanFirst we’re able to easily import an existing NLU project to a workspace. We support files exported from Rasa.ai, Botpress as well as your own custom CSV. 
+You can improve the size and quality of intent training data directly from each intent in a twofold manner. Firstly, you can manually add utterances related to the given intent. Secondly, you can quickly accept similarity-based utterance suggestions from imported data. You can import one-way utterance data using a TXT file and two-way conversational data using a CSV. After clicking `Get Utterance Suggestions` in a selected intent, you will be able to efficiently add training data to the given intent.
