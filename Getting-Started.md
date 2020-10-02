@@ -12,4 +12,6 @@ Jump to: [Accelerating The Development of New NLU Models](https://github.com/zia
 
 ### Accelerating The Development of New NLU Models
 
-* 
+* You're able to import unlabeled data sets as one-way utterance data in the format of a TXT file or two-way conversational data as a CSV file. (See [Uploading unlabeled data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#uploading-unlabeled-data))
+* You can then explore the utterance data to discover new intents or search for specific intents you are already aware of. The list of utterances will automatically be re-ranked based on similarity of already selected utterances in order to expedite the discovery and initial training of new intents. (See [Exploring unlabeled data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#exploring-unlabeled-data))
+* You are then able to create an intent from the selected utterances and further train that intent using the similarity-based suggestion feature. (See [Creating intents from unlabeled data](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#creating-intents-from-unlabeled-data) and [Training intents with similarity search](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#training-intents-with-similarity-search))
