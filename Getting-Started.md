@@ -1,6 +1,6 @@
 HumanFirst is platform agnostic and serves as the data hub for your NLU projects. It can help improve the accuracy of existing models as well as accelerate the development of new NLU models. 
 
-Jump to: [](https://github.com/zia-ai/humanfirst/wiki/Getting-Started#accelerating-the-development-of-new-nlu-models)
+Jump to: [Accelerating The Development of New NLU Models](https://github.com/zia-ai/humanfirst/wiki/Getting-Started#accelerating-the-development-of-new-nlu-models)
 
 ### Improving Accuracy of Existing NLU Models and Project
 
