@@ -1,6 +1,6 @@
 HumanFirst is platform agnostic and serves as the data hub for your NLU projects. It can help improve the accuracy of existing models as well as accelerate the development of new NLU models. 
 
-Jump to: []()
+Jump to: [](E)
 
 ### Improving Accuracy of Existing NLU Models and Project
 
