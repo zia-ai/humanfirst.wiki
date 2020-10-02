@@ -2,6 +2,8 @@
 
 ### [ Home ](https://github.com/zia-ai/humanfirst/wiki)
 
+### [ Getting Started ](https://github.com/zia-ai/humanfirst/wiki/Getting-Started)
+
 ### [ What can I do with HumanFirst? ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases)
 
 ### Tutorial videos 
