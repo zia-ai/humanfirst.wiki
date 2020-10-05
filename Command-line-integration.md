@@ -65,7 +65,7 @@ In order to work with a Rasa project, you can perform commands from within the p
 
 When importing intents from rasa, you have the choice whether you'd like to completely replace the workspace's contents by the contents of bot. This is recommended, or else duplicate intents will be present in case they were already there. Beware that this overwrites any changes made within HumanFirst Studio.
 
-hf rasa import --workspace [workspace id] --clear
+To import, run: `hf rasa import --workspace [workspace id] --clear`
 
 Example:
 ```
