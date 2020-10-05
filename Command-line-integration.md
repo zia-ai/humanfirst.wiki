@@ -90,7 +90,7 @@ Workspace 'playbook-Z6T2R76YXJB65LA62CHOTTPT' successfully exported and merged i
 You may choose to import files using the command line tool in order to automate the synchronization with third party systems. 
 
 ### Conversations
-You can import conversations [in CSV format](https://github.com/zia-ai/humanfirst/wiki/Uploading-unlabeled-data#conversations-csv-file-csv) with `hf conversation import --workspace [workspace id] ./conversations.csv`
+You can import [conversations in CSV format](https://github.com/zia-ai/humanfirst/wiki/Uploading-unlabeled-data#conversations-csv-file-csv) with `hf conversation import --workspace [workspace id] ./conversations.csv`
 
 Example:
 ```
