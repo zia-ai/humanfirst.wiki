@@ -53,10 +53,9 @@ To export the data back, run: `hf botpress export --workspace [workspace id]`. N
 
 Example:
 ```
-$ hf botpress export --workspace playbook-N4OPGXV42VBMVPARPKOYS4TS 
+bp/data/bots/mybot$ hf botpress export --workspace playbook-N4OPGXV42VBMVPARPKOYS4TS 
 Using bot in directory: /home/mrene/work/botpress/out/bp/data/bots/jira
 Writing to /bp/data/bots/mybot/intents/__qna__0jbqco1kjd_question.json
-Writing to /bp/data/bots/mybot/intents/pr.json
 Writing to /bp/data/bots/mybot/intents/query-status.json
 Workspace 'playbook-N4OPGXV42VBMVPARPKOYS4TS' successfully exported and merged into bot data
 ```
