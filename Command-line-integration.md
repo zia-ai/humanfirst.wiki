@@ -61,9 +61,8 @@ Workspace 'playbook-N4OPGXV42VBMVPARPKOYS4TS' successfully exported and merged i
 ```
 
 ### Rasa
-In order to work with a Rasa project, you can perform commands from within the project's directory. If not, replace `hf rasa` by `hf rasa --dir /path/to/rasa/project` in the examples below.
+In order to work with a Rasa project, you can perform commands from within the project's directory. If not, replace `hf rasa` by `hf rasa --dir /path/to/rasa/project` in the examples below. Both Rasa1 (using markdown files) and Rasa2 (using yml files) are supported.
 
-#### v1 (Markdown)
 When importing intents from rasa, you have the choice whether you'd like to completely replace the workspace's contents by the contents of bot. This is recommended, or else duplicate intents will be present in case they were already there. Beware that this overwrites any changes made within HumanFirst Studio.
 
 hf rasa import --workspace [workspace id] --clear
