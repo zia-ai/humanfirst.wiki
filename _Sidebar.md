@@ -4,6 +4,8 @@
 
 ### [ What can I do with HumanFirst? ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases)
 
+### [ Command Line Integration ](https://github.com/zia-ai/humanfirst/wiki/Command-line-integration)
+
 ### Tutorial videos 
 
 > #### [Workspaces](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos#humanfirst-workspaces)
