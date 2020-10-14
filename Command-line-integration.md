@@ -1,4 +1,4 @@
-A command-line tool named `hf` is available to better integrate with bot platforms, and to automate certain actions like importing new conversations or utterances data.
+A command-line tool named `hf` is available to better integrate with bot platforms, and to automate certain actions like importing new conversations or utterances data. You can get the latest version of the `hf` binary in the [releases section](https://github.com/zia-ai/humanfirst/releases) of this repository (look for latest "CLI X.X.X" release).
 
 ## Authenticating
 `hf auth login [email]` will locally prompt for your password and keep you logged in for future commands.
