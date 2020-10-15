@@ -10,3 +10,4 @@ Not sure how/when HumanFirst fits within your workflow? Check out a few [ use-ca
 
 We also have some [tutorial videos](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos).
 
+If you have any questions, [join our Slack community](https://humanfirst-users.slack.com/)
