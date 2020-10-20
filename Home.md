@@ -2,7 +2,7 @@
 
 # Welcome to the HumanFirst documentation!
 
-HumanFirst allows you to improve the performance of existing NLU models, and accelerate the design & development of new NLU models. 
+[HumanFirst](https://www.humanfirst.ai) allows you to improve the performance of existing NLU models, and accelerate the design & development of new NLU models. 
 
 Join hundreds of NLU/NLP developers, product owners and QA beta users who use HumanFirst to more efficiently manage their NLU data throughout the development lifecycle.
 
