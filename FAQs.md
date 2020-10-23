@@ -6,6 +6,8 @@
 
 <details>
   <summary>What languages do you support ?</summary>
+
 * We support 16 languages
 * Arabic, Chinese-simplified, Chinese-traditional, English, French, German, Italian, Japanese, Korean, Dutch, Polish, Portuguese, Spanish, Thai, Turkish, Russian
+
 </details>
