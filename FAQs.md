@@ -13,3 +13,53 @@
 * Arabic, Chinese-simplified, Chinese-traditional, English, French, German, Italian, Japanese, Korean, Dutch, Polish, Portuguese, Spanish, Thai, Turkish, Russian
 
 </details>
+
+<details>
+  <summary>Where do you get suggestions from?</summary>
+
+* Suggestions are not generated, they are taken out of the imported conversational data (utterances or full conversations)
+
+
+</details>
+
+<details>
+  <summary>What are your data sources?</summary>
+
+* Utterances data import via .txt file or .csv
+* Two way conversations data import via .csv files
+
+</details>
+
+<details>
+  <summary>Do you have templates for common intents hierarchy / taxonomy with public data?</summary>
+
+* We are currently working on templates and exposing public / demo datasets
+
+</details>
+
+<details>
+  <summary>How does HumanFirst handle grammatical mistakes?</summary>
+
+* Our system tolerates typos and mistakes because it uses sub-word tokens that will be resilient to typos and grammar errors.
+
+</details>
+
+<details>
+  <summary>How do we get metrics / F-score / perplexity metrics ?</summary>
+
+* Our pipeline does a stratified k-fold split and extracts key metrics for workspaces (f1, precision, recall)
+* We don’t expose those just yet, but we do have them on the short term roadmap to help guide the development of intents.
+* On top of that, we do plan to expose even more active learning features to streamline intents training process even more. 
+
+
+</details>
+
+<details>
+  <summary>Can we manage multiple bots/agents structure?</summary>
+
+* We have the concept of a workspace in which you can develop your intents structure. You can create multiple workspaces in a single account, which can be used to manage different projects within the same organization.
+* * Conversational data can be shared across multiple workspaces.
+* For companies managing projects for various clients, HumanFirst allows for distinct namespaces unique to each organization/client.
+
+
+</details>
