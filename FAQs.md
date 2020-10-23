@@ -58,7 +58,7 @@
   <summary>Can we manage multiple bots/agents structure?</summary>
 
 * We have the concept of a workspace in which you can develop your intents structure. You can create multiple workspaces in a single account, which can be used to manage different projects within the same organization.
-* * Conversational data can be shared across multiple workspaces.
+** Conversational data can be shared across multiple workspaces.
 * For companies managing projects for various clients, HumanFirst allows for distinct namespaces unique to each organization/client.
 
 
