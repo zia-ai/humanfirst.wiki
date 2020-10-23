@@ -1,3 +1,5 @@
+### General
+
 <details>
   <summary>Are you a NLU engine?</summary>
 
@@ -11,6 +13,17 @@
 
 * We support 16 languages
 * Arabic, Chinese-simplified, Chinese-traditional, English, French, German, Italian, Japanese, Korean, Dutch, Polish, Portuguese, Spanish, Thai, Turkish, Russian
+
+</details>
+
+### Data & Integrations
+
+<details>
+  <summary>How do you integrate with NLU engines?</summary>
+
+* We integrate with Rasa & BotPress via our command line integration.
+* DialogFlow & Luis integrations are coming soon.
+
 
 </details>
 
@@ -36,6 +49,8 @@
 * We are currently working on templates and exposing public / demo datasets
 
 </details>
+
+### Machine Learning 
 
 <details>
   <summary>How does HumanFirst handle grammatical mistakes?</summary>
@@ -63,3 +78,30 @@
 
 
 </details>
+
+### Deployment and Privacy
+
+<details>
+  <summary>How is the application deployed at a customer premise?</summary>
+
+* HumanFirst studio is a hosted solution, on premise deployment is on our roadmap, please let us know if this is something important for you.
+
+
+</details>
+
+<details>
+  <summary>What’s the data privacy policy?</summary>
+
+* The gist of it is that you remain in full control of your data. Take a look at how we manage data here.
+
+
+</details>
+
+<details>
+  <summary>How secure is your application?</summary>
+
+* The 2 co-founders were part of a password management company (PasswordBox) acquired by Intel Security - we apply top security practices throughout our application.
+
+
+</details>
+
