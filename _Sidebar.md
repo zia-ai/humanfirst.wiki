@@ -6,6 +6,8 @@
 
 ### [Tutorial videos](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos)
 
+### [FAQs] 
+
 ### [ Command Line Integration ](https://github.com/zia-ai/humanfirst/wiki/Command-line-integration)
 
 ### [ www.humanfirst.ai ](https://www.humanfirsts.ai)
