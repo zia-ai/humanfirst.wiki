@@ -130,7 +130,7 @@
 
 ***
 
-* The gist of it is that you remain in full control of your data. Take a look at how we manage data here.
+* The gist of it is that you remain in full control of your data. Take a look at how we manage data in Data Privacy section below.
 
 ***
 
@@ -148,3 +148,59 @@
 
 </details>
 
+### Data Privacy
+
+<details>
+  <summary>What happens to the data I upload?</summary>
+
+***
+
+* Data uploaded to HumanFirst is stored under Google Cloud's infrastructure. Our data pipeline processes the uploaded file and creates derived representation that can power features like semantic search and recommendations. Data is always encrypted at rest using the AES-256 cipher, and industry-standard security best practices are followed. For more information about Google Cloud's security practices, visit https://cloud.google.com/security
+
+***
+
+</details>
+
+<details>
+  <summary>Who can see the data I upload?</summary>
+
+***
+
+* When you sign up, you are asked to create an organization, you can then invite teammates to this organization in order to share workspaces and unlabelled data sets. People you invite can immediately interact with the data in your organization. You can also revoke access at any time by deleting the user from the settings section.
+
+***
+
+</details>
+
+<details>
+  <summary>If I delete an uploaded file, is it really deleted?</summary>
+
+***
+
+* Utterances and conversation files are immediately deleted following the action from the user interface. Some components of our infrastructure maintain cached copies of the data in order to provide fast access to recommendations and search results - it may therefore take a few minutes before deleted data disappears from a workspace. Automated backups to prevent accidental data loss are kept for an additional 30 days and are automatically cleaned up without needing manual intervention.
+
+***
+
+</details>
+
+<details>
+  <summary>Are you using my data in other ways?</summary>
+
+***
+
+* We will from time to time run algorithm benchmarks and monitor the quality of recommendations provided in order to improve the service. In no case whatsoever do we make your data available to any third parties.
+
+***
+
+</details>
+
+<details>
+  <summary>How is PII handled?</summary>
+
+***
+
+* We expect PII information to be redacted from the uploaded contents, if you notice that you have accidentally uploaded PII data, simply delete the affected file. If you legally require some confirmation of deletion, we will gladly provide one upon request.
+
+***
+
+</details>
