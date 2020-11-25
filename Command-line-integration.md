@@ -88,10 +88,6 @@ Workspace 'playbook-Z6T2R76YXJB65LA62CHOTTPT' successfully exported and merged i
 ### Dialogflow
 HumanFirst supports importing Dialogflow ES agents into a workspace, but Dialogflow CX isn’t supported at the moment (see a comparison of the editions [here](https://cloud.google.com/dialogflow/docs/editions)). If you are interested in Dialogflow CX support, come give us a shout on [our Slack community](https://humanfirst-users.slack.com/join/shared_invite/zt-ghkum6xs-uo538x7cgXUBQgO5l8k3sA#/).
 
-Not all features of Dialogflow ES are supported yet since some features don’t have an equivalent in HumanFirst. For example, intents hierarchy with follow-up intents and responses are not supported. It’s possible to import their structure in HumanFirst, but the follow-up structure may be lost when you import your agent back into Dialogflow. 
-
-HumanFirst doesn't support entities yet. Importing a Dialogflow agent with entities should work, but exporting them back may not be fully supported. Support for them in the HumanFirst Studio user interface is on the roadmap, so stay tuned !
-
 #### Importing a Dialogflow agent
 1. In Dialogflow ES, go to the `Export and Import` section of your agent’s settings, then export your agent to a zip file.
 2. Unzip the downloaded file.
@@ -113,8 +109,9 @@ Agent intents successfully imported into workspace 'playbook-55ZOH4OG3ZH6NNZXH6I
 ```
 5. You may now open the workspace in your browser.
 
+Note: HumanFirst doesn't support entities yet. Importing a Dialogflow agent with entities should work, but exporting them back may not be fully supported. Support for them in the HumanFirst Studio user interface is on the roadmap, so stay tuned !
+
 #### Exporting a Workspace
-Note: HumanFirst doesn’t export all files that are required for Dialogflow to be valid. This means that you’ll need to provide a base agent structure (i.e. a directory that contains the `agent.json` file) from an existing agent, or by simply creating a new agent in Dialogflow and exporting it.
 
 Hint: You can track changes that have been done in HumanFirst by initializing a git repository in the directory of your unzipped agent and then committing the initial files originating from Dialogflow. By doing this, you will be able to easily compare the changes by using `git diff`.
 
