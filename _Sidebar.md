@@ -8,6 +8,8 @@
 
 ### [FAQs](https://github.com/zia-ai/humanfirst/wiki/FAQs)
 
-### [ Command Line Integration ](https://github.com/zia-ai/humanfirst/wiki/Command-line-integration)
+### [ Download Command Line Integration ](https://github.com/zia-ai/humanfirst/releases/tag/cli-0.0.3)
+
+### [ How to use our Command Line Integration ](https://github.com/zia-ai/humanfirst/wiki/Command-line-integration)
 
 ### [ www.humanfirst.ai ](https://www.humanfirst.ai)
