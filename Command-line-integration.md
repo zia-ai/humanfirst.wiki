@@ -134,7 +134,7 @@ Workspace 'playbook-55ZOH4OG3ZH6NNZXH6IG2ZXD' successfully exported
 4. In Dialogflow ES, go to the `Export and Import` section of your agent’s settings, click on `Import from zip`, select the just-created `agent.zip` file and click on import.
 
 #### Advanced usage
-* As previously mentioned, it is possible to mimic the follow-up intents hierarchy when importing the agent into HumanFirst. This will allow you to see the follow-up structure. Since HumanFirst doesn’t support follow-up intents yet, keep in mind that the follow-up structure may not be accurate when importing it back into Dialogflow. Use the `--followup-hierarchy` option at both the import and export to enable this option.
+* It is possible to mimic the follow-up intents hierarchy when importing the agent into HumanFirst. This will allow you to see the follow-up structure. Since HumanFirst doesn’t support follow-up intents yet, keep in mind that the follow-up structure may not be accurate when importing it back into Dialogflow. Use the `--followup-hierarchy` option at both the import and export to enable this option.
 
 
 
