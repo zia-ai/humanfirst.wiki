@@ -1,6 +1,6 @@
-    <details>
-      <summary>Your header here! (Click to expand)</summary>
-      Your content here...</br>
-      (markup only where supported)</br>
-      more content here...</br>
-    </details>
+<details>
+  <summary>Your header here! (Click to expand)</summary>
+  Your content here...
+  > markup like blockquote's should even work on github!
+  more content here...
+</details>
