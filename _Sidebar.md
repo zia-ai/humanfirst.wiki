@@ -1,6 +1,6 @@
 ## Menu
 
-### [ Home ](https://github.com/zia-ai/humanfirst/wiki)
+### [ Introduction ](https://github.com/zia-ai/humanfirst/wiki)
 
 ### [ What can I do with HumanFirst? ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases)
 
