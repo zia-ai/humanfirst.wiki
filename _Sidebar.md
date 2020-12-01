@@ -1,8 +1,10 @@
-## Menu
-
 ### [ Introduction ](https://github.com/zia-ai/humanfirst/wiki)
 
-### [ What can I do with HumanFirst? ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases)
+<details>
+
+<summary> ### [ What can I do with HumanFirst? ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases) </summary> 
+
+</details>
 
 ### [Tutorial videos](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos)
 
