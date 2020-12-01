@@ -1,12 +1,11 @@
 ### [ Introduction ](https://github.com/zia-ai/humanfirst/wiki)
 
-<details>
-
-<summary> [ What can I do with HumanFirst? ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases) </summary> 
-
-</details>
-
-### [Tutorial videos](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos)
+### [ HumanFirst Studio ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases) 
+## [Create account]
+## [Invite colleagues]
+## [Create a workspace]
+## [Upload data]
+### [ Integrations ](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos)
 
 ### [FAQs](https://github.com/zia-ai/humanfirst/wiki/FAQs)
 
