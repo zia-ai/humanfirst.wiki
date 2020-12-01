@@ -2,7 +2,7 @@
 
 <details>
 
-<summary> ### [ What can I do with HumanFirst? ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases) </summary> 
+<summary> [ What can I do with HumanFirst? ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases) </summary> 
 
 </details>
 
