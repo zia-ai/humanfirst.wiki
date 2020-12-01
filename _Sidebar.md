@@ -1,11 +1,25 @@
-### [ Introduction ](https://github.com/zia-ai/humanfirst/wiki)
+## [ Introduction ](https://github.com/zia-ai/humanfirst/wiki)
 
-### [ HumanFirst Studio ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases) 
-## [Create account]
-## [Invite colleagues]
-## [Create a workspace]
-## [Upload data]
-### [ Integrations ](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos)
+## [ HumanFirst Studio ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases) 
+### Create account
+### Invite colleagues
+### Create a workspace
+### Upload data
+
+## [ Integrations ](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos)
+### Command line tool
+### Rasa
+### Dialogflow
+### BotPress
+### Custom
+
+## Guides & Tutorials
+### Bottom-Up NLU
+### Continuous improvement
+### Tuning
+### NLU 
+
+## API
 
 ### [FAQs](https://github.com/zia-ai/humanfirst/wiki/FAQs)
 
