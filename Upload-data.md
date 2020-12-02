@@ -5,6 +5,8 @@ HumanFirst is a powerful labeling solution - so the first step is to import your
 * You can export your data at any time 
 * You can delete your data at any time
 
+If you're using Rasa you can use our CLI to import Rasa conversations to HumanFirst. More info [here.](https://github.com/zia-ai/humanfirst/wiki/Command-Line-Tool----Rasa#importing-rasa-conversations-to-humanfirst)
+
 HumanFirst can either work with chat transcripts, or with lists of utterances.
 
 If you have chat transcripts from either human or bot conversations, HumanFirst can import them so that you can see the context around each input. See [Conversations CSV file](#conversations-csv-file-csv) for details on the file format.
