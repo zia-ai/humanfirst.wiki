@@ -1,1 +1,1 @@
-If you're using a platform other than Rasa, Dialogflow or Botpress and would like to use HumanFirst - [ join our slack ](https://join.slack.com/t/humanfirst-users/shared_invite/zt-ghkum6xs-uo538x7cgXUBQgO5l8k3sA) or shoot an email @ alex.dubois@humanfirst.ai 
+If you're using a platform other than Rasa, Dialogflow or Botpress and would like to use HumanFirst - [ join our slack ](https://join.slack.com/t/humanfirst-users/shared_invite/zt-ghkum6xs-uo538x7cgXUBQgO5l8k3sA) or shoot an email to alex.dubois@humanfirst.ai 
