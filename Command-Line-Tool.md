@@ -1,6 +1,6 @@
 A command-line tool named `hf` is available to better integrate with conversational AI platforms, and to automate certain actions like importing new conversations or utterance data. 
 
-##
+## Download 
 You can download the latest version of the `hf` binary [here](https://github.com/zia-ai/humanfirst/releases/tag/cli-0.0.3).
 
 ## Authenticating
