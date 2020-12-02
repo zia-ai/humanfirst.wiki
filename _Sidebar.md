@@ -1,7 +1,7 @@
 ## [ Introduction ](https://github.com/zia-ai/humanfirst/wiki)
 
 ## HumanFirst Studio 
-### [Create account](https://studio.humanfirst.ai/sign-up/create-account){:target="_blank"}
+### [Create account](https://studio.humanfirst.ai/sign-up/create-account)
 ### [Invite colleagues]
 ### Create a workspace
 ### Upload data
