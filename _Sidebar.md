@@ -6,7 +6,7 @@
 ### Create a workspace
 ### Upload data
 
-## [ Integrations ]
+## Integrations
 ### [ Command line tool ](https://github.com/zia-ai/humanfirst/wiki/Command-Line-Tool)
 ### [ Rasa ](https://github.com/zia-ai/humanfirst/wiki/Command-Line-Tool----Rasa)
 ### [ Dialogflow ](https://github.com/zia-ai/humanfirst/wiki/Command-Line-Tool----Dialogflow)
