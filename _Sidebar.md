@@ -2,8 +2,8 @@
 
 ## HumanFirst Studio 
 ### [Create account](https://studio.humanfirst.ai/sign-up/create-account)
-### [Invite colleagues]
-### Create a workspace
+### [Invite team members](https://github.com/zia-ai/humanfirst/wiki/Invite-team-members)
+### [Create a workspace]
 ### Upload data
 
 ## Integrations
