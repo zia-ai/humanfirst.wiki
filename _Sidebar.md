@@ -11,7 +11,7 @@
 ### [ Rasa ](https://github.com/zia-ai/humanfirst/wiki/Command-Line-Tool----Rasa)
 ### [ Dialogflow ](https://github.com/zia-ai/humanfirst/wiki/Command-Line-Tool----Dialogflow)
 ### [ BotPress ](https://github.com/zia-ai/humanfirst/wiki/Command-Line-Tool----Botpress)
-### [ Custom ] 
+### [ Custom ](https://github.com/zia-ai/humanfirst/wiki/Custom-Integration) 
 
 ## Guides & Tutorials
 ### Bottom-Up NLU
