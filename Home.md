@@ -4,7 +4,7 @@
 
 [HumanFirst](https://www.humanfirst.ai) allows you to improve the performance of existing NLU models, and accelerate the design & development of new NLU models. 
 
-Join hundreds of NLU/NLP developers, product owners and QA beta users who use HumanFirst to more efficiently manage their NLU data throughout the development lifecycle.
+Join hundreds of NLU/NLP developers, product owners and labelers who use HumanFirst to more efficiently manage their NLU data throughout the development lifecycle.
 
 Not sure how/when HumanFirst fits within your workflow? Check out a few [ use-cases ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases). 
 
