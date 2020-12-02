@@ -9,7 +9,7 @@
 ## [ Integrations ](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos)
 ### [ Command line tool ](https://github.com/zia-ai/humanfirst/wiki/Command-Line-Tool)
 ### [ Rasa ](https://github.com/zia-ai/humanfirst/wiki/Command-Line-Tool----Rasa)
-### [ Dialogflow ]
+### [ Dialogflow ](https://github.com/zia-ai/humanfirst/wiki/Command-Line-Tool----Dialogflow)
 ### BotPress
 ### Custom
 
