@@ -18,8 +18,6 @@
 ## [ Guides & Tutorials ](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos)
 ### Bottom-Up NLU
 ### Continuous improvement
-### Tuning
-### NLU 
 
 ## API
 
