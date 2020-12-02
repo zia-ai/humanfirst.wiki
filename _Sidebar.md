@@ -7,7 +7,7 @@
 ### Upload data
 
 ## [ Integrations ](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos)
-### Command line tool
+### [ Command line tool ](https://github.com/zia-ai/humanfirst/wiki/Command-Line-Tool)
 ### Rasa
 ### Dialogflow
 ### BotPress
