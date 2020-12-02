@@ -1,3 +1,6 @@
+## Download 
+You can download the latest version of the `hf` binary [here](https://github.com/zia-ai/humanfirst/releases/tag/cli-0.0.3).
+
 ### Dialogflow
 HumanFirst supports importing Dialogflow ES agents into a workspace, but Dialogflow CX isn’t supported at the moment (see a comparison of the editions [here](https://cloud.google.com/dialogflow/docs/editions)). If you are interested in Dialogflow CX support, come give us a shout on [our Slack community](https://humanfirst-users.slack.com/join/shared_invite/zt-ghkum6xs-uo538x7cgXUBQgO5l8k3sA#/).
 
