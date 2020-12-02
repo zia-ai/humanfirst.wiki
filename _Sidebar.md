@@ -1,6 +1,6 @@
 ## [ Introduction ](https://github.com/zia-ai/humanfirst/wiki)
 
-## [ HumanFirst Studio ](https://github.com/zia-ai/humanfirst/wiki/Use-Cases) 
+## HumanFirst Studio 
 ### Create account
 ### Invite colleagues
 ### Create a workspace
