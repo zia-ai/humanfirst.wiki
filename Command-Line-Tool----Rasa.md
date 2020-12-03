@@ -1,5 +1,5 @@
 ## Download CLI
-You can download the latest version of the `hf` binary [here](https://github.com/zia-ai/humanfirst/releases/tag/cli-0.0.3).
+You can download the latest version of the `hf` binary [here](https://github.com/zia-ai/humanfirst/releases/tag/cli-0.0.4).
 
 ### Rasa
 In order to work with a Rasa project, you can perform commands from within the project's directory. If not, replace `hf rasa` by `hf rasa --dir /path/to/rasa/project` in the examples below. Both Rasa1 (using markdown files) and Rasa2 (using yml files) are supported.
