@@ -18,6 +18,6 @@
 ### [ Bottom-Up NLU ](https://github.com/zia-ai/humanfirst/wiki/Bottom-Up-NLU)
 ### Continuous improvement
 
-## API
+## [ API ](https://github.com/zia-ai/humanfirst/wiki/API) 
 
 ### [FAQs](https://github.com/zia-ai/humanfirst/wiki/FAQs)
