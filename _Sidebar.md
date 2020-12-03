@@ -14,8 +14,8 @@
 ### [ Custom ](https://github.com/zia-ai/humanfirst/wiki/Custom-Integration) 
 
 ## Features
-
-## [ Guides & Tutorials ](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos)
+## Guides
+### [ Tutorials ](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos)
 ### [ Bottom-Up NLU ](https://github.com/zia-ai/humanfirst/wiki/Bottom-Up-NLU)
 ### Continuous improvement
 
