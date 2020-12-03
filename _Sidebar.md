@@ -18,4 +18,4 @@
 ### [ Bottom-Up NLU ](https://github.com/zia-ai/humanfirst/wiki/Bottom-Up-NLU)
 ### [FAQs](https://github.com/zia-ai/humanfirst/wiki/FAQs)
 
-## [ API ](https://github.com/zia-ai/humanfirst/wiki/API) 
+## API (Coming Soon)
