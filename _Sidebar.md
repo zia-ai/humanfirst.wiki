@@ -20,5 +20,3 @@
 ### Continuous improvement
 
 ## [ API ](https://github.com/zia-ai/humanfirst/wiki/API) 
-
-### [FAQs](https://github.com/zia-ai/humanfirst/wiki/FAQs)
