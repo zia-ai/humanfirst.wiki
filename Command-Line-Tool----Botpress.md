@@ -1,5 +1,5 @@
 ## Download 
-You can download the latest version of the `hf` binary [here](https://github.com/zia-ai/humanfirst/releases/tag/cli-0.0.3).
+You can download the latest version of the `hf` binary [here](https://github.com/zia-ai/humanfirst/releases/tag/cli-0.0.4).
 
 ### Botpress
 `hf` expects to be ran from either the Botpress root, or from a bot's directory. 
