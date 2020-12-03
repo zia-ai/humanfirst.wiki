@@ -16,6 +16,8 @@
 ## Guides
 ### [ Tutorials ](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos)
 ### [ Bottom-Up NLU ](https://github.com/zia-ai/humanfirst/wiki/Bottom-Up-NLU)
+### Tuning (Coming soon)
+### NLU (Coming soon)
 ### [FAQs](https://github.com/zia-ai/humanfirst/wiki/FAQs)
 
-## API (Coming Soon)
+## API (Coming soon)
