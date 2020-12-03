@@ -16,7 +16,7 @@
 ## Features
 
 ## [ Guides & Tutorials ](https://github.com/zia-ai/humanfirst/wiki/Tutorial-videos)
-### Bottom-Up NLU
+### [ Bottom-Up NLU ](https://github.com/zia-ai/humanfirst/wiki/Bottom-Up-NLU)
 ### Continuous improvement
 
 ## API
